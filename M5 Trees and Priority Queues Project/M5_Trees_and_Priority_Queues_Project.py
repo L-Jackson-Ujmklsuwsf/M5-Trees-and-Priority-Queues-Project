@@ -1,1 +1,1 @@
-# Checking to make sure the main project file uploads to git correctly.
+# Making sure Binary Expression Tree branch is properly on git
