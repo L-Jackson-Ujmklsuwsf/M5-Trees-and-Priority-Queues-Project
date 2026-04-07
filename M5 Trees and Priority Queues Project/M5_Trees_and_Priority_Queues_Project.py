@@ -1,1 +1,1 @@
-# Checking to make sure the main project file uploads to git correctly.
+# Checking to make sure this branch uploads to git correctly.
